@@ -1,0 +1,27 @@
+{
+  "name": "projeto-jogo-da-forca",
+  "version": "2.0.0",
+  "description": "Jogo da forca executado no terminal com Node.js.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "jogo-da-forca",
+    "terminal",
+    "cli"
+  ],
+  "author": "Edivandro Lima",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
